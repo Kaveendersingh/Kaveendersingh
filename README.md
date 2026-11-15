@@ -38,7 +38,7 @@ I am currently building practical projects focused on business analytics, SQL, P
 
 ### 🤝 Let's Connect
 
-- LinkedIn: Coming soon
+- LinkedIn: [@Kaveendersingh](https://www.linkedin.com/in/kaveender-singh-388b04250/)
 - GitHub: [@Kaveendersingh](https://github.com/Kaveendersingh)
 
 ---
